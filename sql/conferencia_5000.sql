@@ -1,0 +1,1 @@
+SELECT COUNT(*) FROM case_inadimplencia_dataset;

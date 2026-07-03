@@ -1,0 +1,22 @@
+CREATE TABLE case_inadimplencia_dataset (
+    id_cliente VARCHAR(50) PRIMARY KEY,
+    data_contratacao DATE,
+    idade INT,
+    sexo VARCHAR(1),
+    regiao VARCHAR(30),
+    renda_mensal INT,
+    classe_social VARCHAR(1),
+    score_interno INT,
+    canal_aquisicao VARCHAR(50),
+    num_emprestimos_anteriores INT,
+    tempo_relacionamento_dias INT,
+    possui_restricao INT,
+    valor_solicitado INT,
+    prazo_meses INT,
+    taxa_juros_am NUMERIC(5, 4),
+    valor_parcela NUMERIC(10, 2),
+    comprometimento_renda NUMERIC(5, 3),
+    finalidade VARCHAR(50),
+    dias_atraso_max INT,
+    inadimplente_90d INT
+);
